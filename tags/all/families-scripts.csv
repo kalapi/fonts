@@ -2110,6 +2110,10 @@ Anek Malayalam,wght@100,/Expressive/Sincere,50,
 Anek Malayalam,wght@800,/Expressive/Sincere,50,
 Anek Malayalam,wght@100,/Expressive/Stiff,5,
 Anek Malayalam,wght@800,/Expressive/Stiff,5,
+Anek Malayalam,"wdth,wght@75,100",/Expressive/Vintage,0,malayalam
+Anek Malayalam,"wdth,wght@125,100",/Expressive/Vintage,0,malayalam
+Anek Malayalam,"wdth,wght@75,800",/Expressive/Vintage,0,malayalam
+Anek Malayalam,"wdth,wght@125,800",/Expressive/Vintage,0,malayalam
 Anek Malayalam,,/Quality/Concept,70,
 Anek Malayalam,,/Quality/Drawing,70,
 Anek Malayalam,,/Quality/Spacing,80,
@@ -4588,13 +4592,13 @@ Benne,,/Expressive/Business,72,
 Benne,,/Expressive/Calm,0,kannada
 Benne,,/Expressive/Childlike,0,kannada
 Benne,,/Expressive/Competent,50,
-Benne,,/Expressive/Loud,0,kannada
 Benne,,/Expressive/Cute,0,kannada
 Benne,,/Expressive/Excited,0,kannada
 Benne,,/Expressive/Fancy,54,kannada
 Benne,,/Expressive/Futuristic,0,kannada
 Benne,,/Expressive/Happy,0,kannada
 Benne,,/Expressive/Innovative,0,kannada
+Benne,,/Expressive/Loud,0,kannada
 Benne,,/Expressive/Playful,0,kannada
 Benne,,/Expressive/Rugged,27,
 Benne,,/Expressive/Sincere,60,
@@ -7304,6 +7308,7 @@ Chilanka,,/Expressive/Playful,35,
 Chilanka,,/Expressive/Rugged,5,
 Chilanka,,/Expressive/Sincere,60,
 Chilanka,,/Expressive/Vintage,25,
+Chilanka,,/Expressive/Vintage,60,malayalam
 Chilanka,,/Quality/Concept,60,
 Chilanka,,/Quality/Drawing,70,
 Chilanka,,/Quality/Spacing,60,
@@ -13608,13 +13613,13 @@ Hubballi,,/Expressive/Calm,48,kannada
 Hubballi,,/Expressive/Childlike,80,kannada
 Hubballi,,/Expressive/Competent,20,
 Hubballi,,/Expressive/Cute,40,
-Hubballi,,/Expressive/Loud,0,kannada
 Hubballi,,/Expressive/Cute,60,kannada
 Hubballi,,/Expressive/Excited,0,kannada
 Hubballi,,/Expressive/Fancy,0,kannada
 Hubballi,,/Expressive/Futuristic,0,kannada
 Hubballi,,/Expressive/Happy,58,kannada
 Hubballi,,/Expressive/Innovative,0,kannada
+Hubballi,,/Expressive/Loud,0,kannada
 Hubballi,,/Expressive/Playful,5,
 Hubballi,,/Expressive/Playful,52,kannada
 Hubballi,,/Expressive/Rugged,20,
@@ -22979,6 +22984,10 @@ Noto Sans Malayalam,"wdth,wght@62.5,900",/Expressive/Sincere,20,
 Noto Sans Malayalam,"wdth,wght@100,100",/Expressive/Sincere,22,
 Noto Sans Malayalam,"wdth,wght@100,900",/Expressive/Sincere,22,
 Noto Sans Malayalam,,/Expressive/Stiff,10,
+Noto Sans Malayalam,"wdth,wght@62.5,100",/Expressive/Vintage,0,malayalam
+Noto Sans Malayalam,"wdth,wght@100,100",/Expressive/Vintage,0,malayalam
+Noto Sans Malayalam,"wdth,wght@62.5,900",/Expressive/Vintage,0,malayalam
+Noto Sans Malayalam,"wdth,wght@100,900",/Expressive/Vintage,0,malayalam
 Noto Sans Malayalam,,/Quality/Concept,70,
 Noto Sans Malayalam,,/Quality/Drawing,70,
 Noto Sans Malayalam,,/Quality/Spacing,70,
@@ -25636,6 +25645,7 @@ Noto Serif Malayalam,,/Expressive/Rugged,40,
 Noto Serif Malayalam,wght@100,/Expressive/Sincere,75,
 Noto Serif Malayalam,wght@900,/Expressive/Sincere,75,
 Noto Serif Malayalam,,/Expressive/Vintage,40,
+Noto Serif Malayalam,,/Expressive/Vintage,50,malayalam
 Noto Serif Malayalam,,/Quality/Concept,70,
 Noto Serif Malayalam,,/Quality/Drawing,70,
 Noto Serif Malayalam,,/Quality/Spacing,70,
@@ -27270,8 +27280,8 @@ Padyakke Expanded One,,/Expressive/Excited,15,
 Padyakke Expanded One,,/Expressive/Fancy,54,kannada
 Padyakke Expanded One,,/Expressive/Futuristic,88,kannada
 Padyakke Expanded One,,/Expressive/Happy,38,
-Padyakke Expanded One,,/Expressive/Loud,0,kannada
 Padyakke Expanded One,,/Expressive/Innovative,60,kannada
+Padyakke Expanded One,,/Expressive/Loud,0,kannada
 Padyakke Expanded One,,/Expressive/Playful,26,
 Padyakke Expanded One,,/Expressive/Rugged,50,
 Padyakke Expanded One,,/Expressive/Sincere,40,
